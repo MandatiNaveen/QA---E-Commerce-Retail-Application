@@ -1,0 +1,19 @@
+{
+  "name": "practice-automation",
+  "version": "1.0.0",
+  "description": "Capstone automation framework — practice.hackthestack.in",
+  "scripts": {
+    "test":          "npx playwright test",
+    "test:account":  "npx playwright test tests/account/",
+    "test:browsing": "npx playwright test tests/browsing/",
+    "test:detail":   "npx playwright test tests/detail/",
+    "test:cart":     "npx playwright test tests/cart/",
+    "test:checkout": "npx playwright test tests/checkout/",
+    "test:e2e":      "npx playwright test tests/e2e/",
+    "report":        "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "typescript": "^5.4.0"
+  }
+}
